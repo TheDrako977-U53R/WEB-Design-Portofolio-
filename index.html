@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="mouse-bg">
+    <div class="circle"></div>
+</div>
+
+<!-- Popup container -->
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <span id="closePopup" class="close">&times;</span>
+    <h1>My Identification</h1>
+
+    <div class="circle-img"></div>
+
+    <p>A detailed info about me</p>
+    <h2>Nasrulloh Tri Ramadhani</h2>
+    <h3>242410103054</h3>
+    <h4>Sumbersari, Jalan Kalimantan X</h4>
+    <h5>18 Years Old</h5>
+    <h6>20 October 2006</h6>
+  </div>
+</div>
+
+    <header>
+        <nav>
+            <h1>My Portfolio</h1>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero">
+        <div class="python"></div>
+        <div class="csharp"></div>
+        <div class="golang"></div>
+        <div class="html"></div>
+
+        <h1>Hi, I'm Nasrulloh Tri Ramadhani</h1>
+        <p>College Student of Universitas Jember</p>
+        <p>Majoring in Informatics</p>
+        <button id="heroBtn">Learn More</button>
+    </section>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>I am a little beginner progammer from Probolinggo who wishes to be an expert, aka developer. Especially in interactive programming, such as Game Development, Graphic Engineer, etc. I'm an experienced Python and C# programmer but still fairly new to everything else. I hope my dream to be a developer won't be just a dream in the sky, and for that I'll do my absolute best to make do it.</p>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <h3>Data Analyst and Software Design</h3>
+                <p>A project to which finding out the factors of the agriculture problem in a country to improve and avoid the same thing again.</p>
+            </div>
+            <div class="project-card">
+                <h3>WEB Programming</h3>
+                <p>A project to which making a working unique and cool-looking WEB design.</p>
+            </div>
+            <div class="project-card">
+                <h3>Project 3</h3>
+                <p>Coming soon</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form id="contactForm">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email" required>
+            <textarea placeholder="Your Message" required></textarea>
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 My Portfolio. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
